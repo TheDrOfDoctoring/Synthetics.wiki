@@ -1,0 +1,1 @@
+## [Recipes Information](../Configuration/Recipes.md)
