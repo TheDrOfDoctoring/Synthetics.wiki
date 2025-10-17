@@ -1,8 +1,8 @@
 # Table of Contents
 
-### [Home](https://github.com/TheDrOfDoctoring/Synthetics/wiki)
+## [Home](https://github.com/TheDrOfDoctoring/Synthetics/wiki)
 
-<details><summary>Players</summary>
+### <details><summary>Players</summary>
 
 - [Summary](https://github.com/TheDrOfDoctoring/Synthetics/wiki/1.1-Summary)
 - [Research](https://github.com/TheDrOfDoctoring/Synthetics/wiki/1.2-Research)
@@ -14,7 +14,7 @@
 
 </details>
 
-<details><summary>Modpack Developers / Configuration</summary>
+### <details><summary>Modpack Developers / Configuration</summary>
 
 - [Summary](https://github.com/TheDrOfDoctoring/Synthetics/wiki/2.1-Summary)
 - [Recipes](https://github.com/TheDrOfDoctoring/Synthetics/wiki/2.2-Recipes)
@@ -22,7 +22,7 @@
 
 </details>
 
-<details><summary>Addon Developers</summary>
+### <details><summary>Addon Developers</summary>
 
 - [Summary](https://github.com/TheDrOfDoctoring/Synthetics/wiki/3.1-Summary)
 - [Abilities](https://github.com/TheDrOfDoctoring/Synthetics/wiki/3.2-Abilities)
