@@ -7,13 +7,13 @@ This mod is largely data-driven, so this wiki will cover information for both pl
 
 ## For Players:
 
-[Player Overview](1.1-Summary.md)
+[Player Overview](1.1-Summary)
 
 ## For Modpack Developers / Configuration:
 
-[Configuration Overview](2.1-Summary.md)
+[Configuration Overview](2.1-Summary)
 
 ## For Addon Developers:
 
-[Addon Overview](3.1-Summary.md)
+[Addon Overview](3.1-Summary)
 
